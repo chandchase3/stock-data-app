@@ -1,0 +1,46 @@
+.container {
+  border: 2px solid #333; /* subtle border */
+  padding: 2rem;
+  max-width: 300px;
+  margin: 2rem auto; /* horizontal centering only */
+  text-align: center;
+  border-radius: 10px;
+  background-color: #1e1e1e; /* dark panel */
+  color: #e0e0e0;
+}
+
+.count {
+  font-size: 2rem;
+  margin: 1rem 0;
+}
+
+.buttons button {
+  margin: 0 0.5rem;
+  padding: 0.5rem 1rem;
+  font-size: 1.2rem;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  background-color: #333;
+  color: #e0e0e0;
+  transition: background-color 0.2s;
+}
+
+.buttons button:hover {
+  background-color: #555;
+}
+
+/* Responsive for smaller windows */
+@media (max-width: 480px) {
+  .container {
+    padding: 1rem;
+    margin: 1rem;
+  }
+  .count {
+    font-size: 1.5rem;
+  }
+  .buttons button {
+    padding: 0.4rem 0.8rem;
+    font-size: 1rem;
+  }
+}
