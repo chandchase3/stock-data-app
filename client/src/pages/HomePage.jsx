@@ -1,9 +1,10 @@
 import Layout from '../components/Layout';
+import Home from '../features/home/Home';
 
 const HomePage = () => {
   return (
     <Layout>
-      <p>Welcome to your stock data app!</p>
+      <Home />
     </Layout>
   );
 };

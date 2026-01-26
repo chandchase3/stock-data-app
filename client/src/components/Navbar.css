@@ -1,40 +1,70 @@
 .navbar {
   display: flex;
   justify-content: space-between; /* logo left, links right */
-  align-items: center;
-  background-color: #1e1e1e; /* dark mode */
-  padding: 1rem 2rem;
-  color: #e0e0e0;
-  box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+  align-items: stretch; /* links stretch to navbar height */
+  width: 100%;
+  background-color: #000000;
+  border-bottom: 1px solid #2a2a2a;
+  padding: 0; /* navbar itself has no padding */
+  margin: 0;
+  height: 45px; /* slightly taller navbar */
 }
 
+/* Left logo */
 .navbar-logo a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0 0.75rem; /* horizontal breathing room */
   font-size: 1.5rem;
-  font-weight: bold;
-  color: #e0e0e0;
+  font-weight: 300;
+  color: #aab0ce;
+  text-decoration: none;
+  border-radius: 2px;
+
+  height: 100%; /* fills n
+  avbar vertically */
+  transition: background-color 0.15s ease, color 0.15s ease;
 }
 
+/* Right links container */
 .navbar-links {
-  display: flex;       /* makes items in a row */
-  gap: 1rem;           /* spacing between links */
+  display: flex;
+  gap: 0; /* items touch each other horizontally */
 }
 
+/* All nav links */
 .navbar-links a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0 0.75rem; /* horizontal breathing room */
+  font-size: 1.5rem; /* keep text same size */
+  font-weight: 200;
   color: #e0e0e0;
-  font-weight: 500;
-  transition: color 0.2s;
+  text-decoration: none;
+  border-radius: 2px;
+
+  height: 100%; /* stretch to full navbar height */
+  transition: background-color 0.15s ease, color 0.15s ease;
 }
 
-.navbar-links a:hover {
-  color: #ffffff;
+/* Hover effect */
+.navbar a:hover {
+  background-color: rgba(59, 130, 246, 0.15); /* blue hover box */
+  color: #3b82f6;
 }
 
-/* Responsive tweak: reduce gap on smaller screens */
+/* Responsive tweak */
 @media (max-width: 600px) {
   .navbar {
-    padding: 1rem;
+    height: 56px; /* slightly smaller on mobile */
   }
-  .navbar-links {
-    gap: 0.5rem;
+
+  .navbar-logo a,
+  .navbar-links a {
+    padding: 0 0.5rem;
   }
 }

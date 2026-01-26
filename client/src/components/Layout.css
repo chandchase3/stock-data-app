@@ -1,18 +1,18 @@
 .page-container {
   max-width: 1200px;
   margin: 0 auto; /* horizontal centering only */
-  padding: 2rem; /* spacing from top */
+  padding: 0; /* spacing from top */
 }
 
 /* Responsive padding for smaller windows */
 @media (max-width: 768px) {
   .page-container {
-    padding: 1rem;
+    padding: 0;
   }
 }
 
 @media (max-width: 480px) {
   .page-container {
-    padding: 0.5rem;
+    padding: 0;
   }
 }

@@ -4,17 +4,17 @@ import './Navbar.css';
 const Navbar = () => {
   return (
     <nav className="navbar">
-      {/* Left - Logo */}
+      {/* Left */}
       <div className="navbar-logo">
         <Link to="/">Home</Link>
       </div>
 
-      {/* Middle & Right - All nav items */}
+      {/* Right */}
       <div className="navbar-links">
-        <Link to="/counter">Counter</Link>
-        <Link to="/search">Search</Link>
         <Link to="/lists">Lists</Link>
         <Link to="/news">News</Link>
+        <Link to="/search">Search</Link>
+        <Link to="/notes">Notes</Link>
         <Link to="/profile">Profile</Link>
       </div>
     </nav>
