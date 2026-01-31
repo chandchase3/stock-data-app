@@ -9,22 +9,6 @@
   margin: 0 auto;
 }
 
-.searchInput {
-  width: 100%;
-  padding: 0.5rem 0.75rem;
-  border-radius: 8px;
-  border: 1px solid #333;
-  background-color: #2a2a3f;
-  color: #e0e0e0;
-  font-size: 1rem;
-  outline: none;
-  margin-bottom: 1rem;
-}
-
-.searchInput::placeholder {
-  color: #888;
-}
-
 .tagsContainer {
   display: flex;
   flex-wrap: wrap;

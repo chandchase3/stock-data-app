@@ -1,23 +1,11 @@
-import { useDispatch } from 'react-redux';
-
 import ListsNav from './components/ListsNav';
-import AddList from './components/AddList';
-import ListsContainer from './components/ListsContainer'; // <-- new container
-
-import { addList } from './listsSlice';
+import ListsContainer from './components/ListsContainer'; // contains InputFields (Add + Search)
 
 const ListsView = () => {
-  const dispatch = useDispatch();
-
-  const handleAddList = (name) => {
-    dispatch(addList({ id: Date.now(), name }));
-  };
-
   return (
     <div>
       <ListsNav />
-      <AddList onAdd={handleAddList} />
-      {/* Replace FindList + ListsDisplay with ListsContainer */}
+      {/* Combined Add + Search + Tag filters + ListsDisplay */}
       <ListsContainer />
     </div>
   );

@@ -19,7 +19,7 @@ export const fakeLists = [
     "marketData": {
       "lastUpdated": "2025-01-28T09:10:00Z"
     },
-    "items": ["AAPL", "MSFT", "NVDA", "AMD", "GOOGL"]
+    "items": ["AAPL", "MSFT", "NVDA", "AMD", "GOOGL", "AMZN", "META",   "TSLA", "NFLX", "INTC", "CRM", "ADBE", "ORCL", "CSCO", "IBM", "SAP", "UBER", "LYFT", "SNAP", "TWTR", "ZM", "SQ", "PYPL", "SHOP", ]
   },
   {
     "id": "list-002",

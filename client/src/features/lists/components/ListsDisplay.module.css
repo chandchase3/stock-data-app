@@ -48,3 +48,18 @@
   color: #ffa500; /* orange on hover */
   cursor: default;
 }
+
+
+.listWrapper {
+  display: flex;
+  align-items: center;
+  padding: 0.5rem 0;
+  cursor: pointer;
+  gap: 0.5rem; /* small space between name and tickers */
+}
+
+.tickers {
+  font-size: 0.85rem;
+  color: #aaa;
+  font-style: italic;
+}

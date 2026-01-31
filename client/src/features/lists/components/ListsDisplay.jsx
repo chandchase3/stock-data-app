@@ -12,12 +12,22 @@ const ListsDisplay = ({ lists, selectedListId, onSelect }) => {
   return (
     <div className={styles.container}>
       {lists.map(list => (
-        <ListItem
+        <div
           key={list.id}
-          list={list}
-          isSelected={list.id === selectedListId}
+          className={styles.listWrapper}
           onClick={() => onSelect(list.id)}
-        />
+        >
+          <ListItem
+            list={list}
+            isSelected={list.id === selectedListId}
+          />
+          {/* Show tickers immediately after list name */}
+          {list.items && list.items.length > 0 && (
+            <span className={styles.tickers}>
+              {' '}{list.items.join(', ')}
+            </span>
+          )}
+        </div>
       ))}
 
       {selectedList && selectedList.items && selectedList.items.length > 0 && (

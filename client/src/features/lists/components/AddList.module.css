@@ -1,9 +1,0 @@
-:root {
-  --add-list-bg: #000000;
-  --add-list-color: rgb(134, 146, 255);
-}
-
-.addListContainer {
-  background-color: var(--add-list-bg);
-  color: var(--add-list-color);
-}
