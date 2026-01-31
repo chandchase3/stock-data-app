@@ -1,12 +1,10 @@
 :root {
-  /* Core colors */
+  /* Core dark theme colors */
   --bg-main: #0b0f19;
   --bg-surface: #111827;
   --bg-elevated: #1f2933;
-
   --text-primary: #e5e7eb;
   --text-secondary: #9ca3af;
-
   --border-subtle: #1f2937;
   --accent: #3b82f6;
 }
@@ -27,11 +25,23 @@ body {
 
 main {
   background-color: var(--bg-main);
-  min-height: calc(100vh - 56px); /* subtract navbar */
+  min-height: calc(100vh - 56px); /* leave room for navbar */
   padding: 0;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
 }
 
 h1, h2, h3, h4, h5, h6,
 p {
   margin-top: 0;
+}
+
+/* Responsive font size */
+@media (max-width: 600px) {
+  body {
+    font-size: 14px;
+  }
 }

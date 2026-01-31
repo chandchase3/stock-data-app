@@ -1,0 +1,67 @@
+/* Navbar.module.css - modular, non-repetitive, same look */
+
+:root {
+  --navbar-bg: #000000;
+  --navbar-border: #2a2a2a;
+  --logo-color: #aab0ce;
+  --link-color: #e0e0e0;
+  --hover-bg: rgba(59, 130, 246, 0.15);
+  --hover-color: #3b82f6;
+}
+
+/* Navbar container */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  width: 100%;
+  background-color: var(--navbar-bg);
+  border-bottom: 1px solid var(--navbar-border);
+  padding: 0;
+  margin: 0;
+  height: 40px; /* fixed height for all screens */
+}
+
+/* Common styles for all links inside navbar */
+.navbar a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 0.75rem; /* horizontal breathing room */
+  font-size: 1.5rem;
+  text-decoration: none;
+  border-radius: 2px;
+  height: 100%;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+/* Logo link */
+.navbarLogo a {
+  font-weight: 300;
+  color: var(--logo-color);
+}
+
+/* Nav links */
+.navbarLinks a {
+  font-weight: 200;
+  color: var(--link-color);
+}
+
+/* Hover effect for all links */
+.navbar a:hover {
+  background-color: var(--hover-bg);
+  color: var(--hover-color);
+}
+
+/* Flex container for right links */
+.navbarLinks {
+  display: flex;
+  gap: 0; /* items touch horizontally */
+}
+
+/* Responsive tweak: just shrink horizontal padding */
+@media (max-width: 600px) {
+  .navbar a {
+    padding: 0 0.5rem;
+  }
+}

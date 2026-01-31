@@ -1,10 +1,10 @@
 import Layout from '../components/Layout';
-import Lists from '../features/lists/Lists';
+import ListsView from '../features/lists/ListsView';
 
 const ListsPage = () => {
   return (
     <Layout>
-      <Lists />
+      <ListsView />
     </Layout>
   );
 };

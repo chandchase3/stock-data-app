@@ -1,0 +1,55 @@
+.findListContainer {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 100%; /* full width */
+  margin: 0 auto;
+  background-color: #1e1e2f;
+  padding: 1rem;
+  border-radius: 12px;
+  color: #e0e0e0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.searchInput {
+  width: 100%; /* take up full container width */
+  padding: 0.5rem 0.75rem;
+  border-radius: 8px;
+  border: 1px solid #333;
+  background-color: #2a2a3f;
+  color: #e0e0e0;
+  font-size: 1rem;
+  outline: none;
+}
+
+.searchInput::placeholder {
+  color: #888;
+}
+
+.resultsList {
+  margin-top: 0.5rem;
+  list-style: none;
+  padding-left: 0;
+  max-height: 200px;
+  overflow-y: auto;
+  border: 1px solid #333;
+  border-radius: 8px;
+  background-color: #2a2a3f;
+  width: 100%; /* match input width */
+}
+
+.resultItem {
+  padding: 0.5rem 0.75rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.resultItem:hover {
+  background-color: #3a3a5a;
+}
+
+.noResults {
+  padding: 0.5rem 0.75rem;
+  color: #888;
+  font-style: italic;
+}

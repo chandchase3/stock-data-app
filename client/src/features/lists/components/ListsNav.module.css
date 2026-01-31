@@ -1,0 +1,9 @@
+:root {
+  --navbar-bg: #000000;
+  --navbar-color: yellow;
+}
+
+.navbar {
+  background-color: var(--navbar-bg);
+  color: var(--navbar-color)
+} ;

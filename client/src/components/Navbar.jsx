@@ -1,16 +1,17 @@
+// Navbar.jsx
 import { Link } from 'react-router-dom';
-import './Navbar.css';
+import styles from './Navbar.module.css';
 
 const Navbar = () => {
   return (
-    <nav className="navbar">
+    <nav className={styles.navbar}>
       {/* Left */}
-      <div className="navbar-logo">
+      <div className={styles.navbarLogo}>
         <Link to="/">Home</Link>
       </div>
 
       {/* Right */}
-      <div className="navbar-links">
+      <div className={styles.navbarLinks}>
         <Link to="/lists">Lists</Link>
         <Link to="/news">News</Link>
         <Link to="/search">Search</Link>
